@@ -76,8 +76,7 @@ e acesse `http://localhost:5500`.
 
 ## Publicar de graça
 
-Antes de publicar, troque **`SEU-DOMINIO`** pelo endereço final em 3 arquivos: `index.html` (canonical e og:*), `robots.txt` e `sitemap.xml`.
-Ex.: `https://paulo-ricardo.vercel.app`.
+O site está em **`pauloricardo-dev.vercel.app`**. Se comprar um domínio próprio, troque esse endereço em 3 arquivos: `index.html` (canonical e og:*), `robots.txt` e `sitemap.xml`.
 
 ### Opção A: Vercel (recomendado)
 1. Suba esta pasta para um repositório no GitHub (ex.: `PauloRsz/portfolio`).
