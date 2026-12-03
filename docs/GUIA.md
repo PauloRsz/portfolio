@@ -12,7 +12,7 @@ css/style.css    Visual: cores, fontes, temas escuro/claro, layout responsivo
 js/main.js       Monta a página a partir do data.js + interações (tema, menu, animações)
 img/projetos/    Prints dos projetos (.webp ou .jpg, ~1200x750 px)
 img/og-image.png Imagem que aparece ao compartilhar o link (1200x630)
-favicon.svg      Ícone da aba
+favicon.png      Ícone da aba (PNG transparente; apple-touch-icon.png e img/icone-512.png para celular)
 robots.txt       Instruções para o Google
 sitemap.xml      Mapa do site para o Google
 ```
