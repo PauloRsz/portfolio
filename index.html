@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- =========================================================
+       SEO: edite título, descrição e endereço do site aqui.
+       Troque "SEU-DOMINIO" pelo endereço final (ex.: paulo-ricardo.vercel.app)
+       ========================================================= -->
+  <title>Paulo Ricardo | Sites e sistemas web para pequenas empresas</title>
+  <meta name="description" content="Desenvolvedor web e tecnólogo em ADS na região de Jales – SP. Crio landing pages, sites institucionais e sistemas sob medida (agendamento, cadastros, ordens de serviço) com Node.js, PHP e MySQL.">
+  <meta name="author" content="Paulo Ricardo Pereira da Silva">
+  <link rel="canonical" href="https://SEU-DOMINIO/">
+
+  <!-- Open Graph (prévia ao compartilhar no WhatsApp, LinkedIn etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Paulo Ricardo | Sites e sistemas web para pequenas empresas">
+  <meta property="og:description" content="Landing pages, sites institucionais e sistemas sob medida para pequenas empresas e comércio local.">
+  <meta property="og:url" content="https://SEU-DOMINIO/">
+  <meta property="og:image" content="https://SEU-DOMINIO/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F4F3EF" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Aplica o tema salvo ANTES de pintar a tela (evita "piscar") -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("tema");
+        if (t === "claro" || t === "escuro") document.documentElement.dataset.tema = t;
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fontes: Space Grotesk (títulos) e JetBrains Mono (detalhes técnicos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <!-- Fonte manuscrita só com as letras de "ponto zero" (arquivo minúsculo) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&text=pontozer%20&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Conteúdo (data.js) e montagem da página (main.js) -->
+  <script src="data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="topo">
+    <div class="topo__inner">
+      <a class="marca" href="#inicio" aria-label="Início">
+        <svg class="marca__icone" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 1v7M12 16v7M1 12h7M16 12h7" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span class="marca__nome" data-campo="pessoa.nomeCurto">Paulo Ricardo</span>
+      </a>
+
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-btn__barras" aria-hidden="true"></span>
+        <span class="sr-only">Abrir menu</span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Seções do site">
+        <a href="#projetos">Projetos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#stack">Stack</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="tema-btn" type="button" aria-pressed="false">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="2.5" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 17.5 17.5 2.5V17.5Z" fill="currentColor"/></svg>
+        <span class="tema-btn__txt">Papel</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ===================== HERO ===================== -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="hero__coord" aria-hidden="true">
+        <span>X <b class="js-x">0000.00</b></span>
+        <span>Y <b class="js-y">0000.00</b></span>
+      </div>
+
+      <div class="hero__inner">
+        <p class="hero__nome" data-campo="pessoa.nome">Paulo Ricardo Pereira da Silva</p>
+
+        <div class="hero__medida">
+          <h1 id="hero-titulo" class="hero__titulo">
+            <span class="sr-only js-titulo-full"></span>
+            <span class="js-titulo-typed" aria-hidden="true"></span><span class="cursor" aria-hidden="true"></span>
+          </h1>
+          <!-- Linha de cota: mede a largura real do título em mm -->
+          <div class="cota" aria-hidden="true">
+            <span class="cota__linha"></span>
+            <span class="cota__valor"><b class="js-cota">000,0</b> mm</span>
+          </div>
+        </div>
+
+        <p class="hero__sub js-hero-sub"></p>
+
+        <div class="hero__acoes">
+          <a class="btn btn--primario js-btn-projetos" href="#projetos">Ver projetos</a>
+          <a class="btn btn--secundario js-whats" href="#contato" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+            <span class="js-btn-whats-txt">Falar no WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Carimbo (legenda de desenho técnico) + "ponto zero" do site:
+           eixos X/Y saindo do canto inferior esquerdo, símbolo de zero-peça
+           (como no CNC) e uma anotação feita "à mão" -->
+      <div class="hero__carimbo">
+        <dl class="carimbo js-carimbo-hero"></dl>
+        <div class="origem" aria-hidden="true">
+          <span class="eixo eixo--y"><i>Y</i></span>
+          <span class="eixo eixo--x"><i>X</i></span>
+          <span class="origem__ponto js-origem"></span>
+          <svg class="origem__seta" viewBox="0 0 64 50" fill="none">
+            <path pathLength="100" d="M60 44 C 44 47, 26 44, 16 33 C 10 26, 8 18, 7 11"/>
+            <path pathLength="100" class="origem__ponta" d="M1.5 17.5 L 7 9.5 L 13.5 16"/>
+          </svg>
+          <span class="origem__nota">ponto zero</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJETOS ===================== -->
+    <section id="projetos" class="secao" aria-labelledby="t-projetos">
+      <header class="secao__cab">
+        <span class="secao__folha">Folha 02</span>
+        <h2 id="t-projetos">Projetos</h2>
+        <span class="divisor" aria-hidden="true"></span>
+      </header>
+      <p class="secao__intro">Cada projeto começa por um problema real de um negócio. Abaixo, o que estava errado, o que eu construí e o que mudou.</p>
+      <div class="projetos js-projetos"></div>
+    </section>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section id="servicos" class="secao" aria-labelledby="t-servicos">
+      <header class="secao__cab">
+        <span class="secao__folha">Folha 03</span>
+        <h2 id="t-servicos">Serviços</h2>
+        <span class="divisor" aria-hidden="true"></span>
+      </header>
+      <p class="secao__intro">Preço fechado antes de começar, prazo combinado por escrito e código entregue para você. Escolha um serviço e peça o orçamento com um clique.</p>
+      <div class="servicos js-servicos" role="list"></div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section id="sobre" class="secao" aria-labelledby="t-sobre">
+      <header class="secao__cab">
+        <span class="secao__folha">Folha 04</span>
+        <h2 id="t-sobre">Da máquina CNC ao código</h2>
+        <span class="divisor" aria-hidden="true"></span>
+      </header>
+      <div class="sobre">
+        <div class="sobre__texto js-sobre"></div>
+        <ol class="trajetoria js-trajetoria" aria-label="Trajetória profissional"></ol>
+      </div>
+    </section>
+
+    <!-- ===================== STACK ===================== -->
+    <section id="stack" class="secao" aria-labelledby="t-stack">
+      <header class="secao__cab">
+        <span class="secao__folha">Folha 05</span>
+        <h2 id="t-stack">Ficha técnica</h2>
+        <span class="divisor" aria-hidden="true"></span>
+      </header>
+      <div class="placa">
+        <span class="rebite" aria-hidden="true"></span><span class="rebite" aria-hidden="true"></span>
+        <span class="rebite" aria-hidden="true"></span><span class="rebite" aria-hidden="true"></span>
+        <p class="placa__cab"><span>Modelo PRPS-DEV</span><span>Fabricação: Jales – SP</span></p>
+        <dl class="placa__lista js-stack"></dl>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section id="contato" class="secao contato" aria-labelledby="t-contato">
+      <header class="secao__cab">
+        <span class="secao__folha">Folha 06</span>
+        <h2 id="t-contato">Vamos conversar sobre o seu projeto</h2>
+        <span class="divisor" aria-hidden="true"></span>
+      </header>
+      <p class="secao__intro">Respondo em até um dia útil. Conte o que você precisa; o orçamento é sem compromisso.</p>
+      <ul class="contatos js-contatos"></ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p><span class="js-ano">2026</span> <span data-campo="pessoa.nome">Paulo Ricardo Pereira da Silva</span></p>
+    <p class="rodape__mono">Desenhado e programado sem template. <a href="#inicio">Voltar ao topo</a></p>
+  </footer>
+
+  <noscript>
+    <p class="noscript">Ative o JavaScript para ver os projetos e serviços.</p>
+  </noscript>
+</body>
+</html>

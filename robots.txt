@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Troque SEU-DOMINIO pelo endereço final do site
+Sitemap: https://SEU-DOMINIO/sitemap.xml
